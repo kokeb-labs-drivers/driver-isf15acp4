@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-isf15acp4 authors
 /**
  * @file mock_isf15acp4_bus.hpp
  * @brief The test ports: the controller model behind a write-only bus with pins and a virtual

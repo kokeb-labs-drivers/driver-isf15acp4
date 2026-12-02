@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-isf15acp4 authors
 /**
  * @file esp32_isf15acp4_port.hpp
  * @brief ESP-IDF port for the ISF15ACP4 driver: spi_master (write only, no MISO) for the display

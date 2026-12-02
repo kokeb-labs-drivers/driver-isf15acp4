@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-isf15acp4 authors
 /**
  * @file test_errors.cpp
  * @brief Error values: every chip-specific one is returned somewhere, and InvalidArgument sends

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-isf15acp4 authors
 /**
  * @file fuzz_isf15acp4.cpp
  * @brief Fuzz target: the driver over the display-controller model, with a fuzzer that chooses the

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-isf15acp4 authors
 /**
  * @file read_switch_returns_void.cpp
  * @brief Must NOT compile: an optional hook with the wrong signature is rejected, not ignored.

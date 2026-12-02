@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-isf15acp4 authors
 /**
  * @file now_ms_wide.cpp
  * @brief Must NOT compile: a NowMs hook that returns a 64-bit count would hide a wrapping counter

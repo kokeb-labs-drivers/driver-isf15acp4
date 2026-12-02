@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-isf15acp4 authors
 /**
  * @file mock_isf15acp4.hpp
  * @brief An independent model of the SSD1331 display controller as wired in the ISF15ACP4: the

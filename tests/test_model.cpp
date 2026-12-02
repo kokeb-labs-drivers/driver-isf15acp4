@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-isf15acp4 authors
 /**
  * @file test_model.cpp
  * @brief The pin and state model: the datasheet's power sequence as rules the model checks, the

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-isf15acp4 authors
 /**
  * @file hook_narrowed_parameter.cpp
  * @brief Must NOT compile: a Write hook with a narrower length would truncate every transfer, so
