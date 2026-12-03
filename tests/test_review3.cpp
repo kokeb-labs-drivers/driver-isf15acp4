@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-isf15acp4 authors
 /**
  * @file test_review3.cpp
  * @brief Tests from review round 3: the stored configuration stays valid whatever order the

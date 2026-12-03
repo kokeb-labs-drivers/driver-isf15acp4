@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-isf15acp4 authors
 /**
  * @file gpio_set_returns_void.cpp
  * @brief Must NOT compile: GpioSet drives RES# and the supply enable: a hook that returns void

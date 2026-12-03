@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-isf15acp4 authors
 /**
  * @file test_support.hpp
  * @brief Shared helpers of the host tests: a driver on the full port, and model queries.
@@ -10,6 +12,7 @@
 #include <cstdint>
 #include <type_traits>
 
+#include "bit_cast_compat.hpp"
 #include "isf15acp4.hpp"
 #include "mock_isf15acp4_bus.hpp"
 #include "test_harness.hpp"
@@ -21,7 +24,7 @@ namespace is = ::isf15acp4;
 /// An enumeration value that no enumerator has: for the tests of the argument checks.
 template <class E>
 E Raw(std::underlying_type_t<E> value) noexcept {
-  return std::bit_cast<E>(value);
+  return kb_test_compat::BitCast<E>(value);
 }
 
 /// A full port with a driver on it.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-isf15acp4 authors
 /**
  * @file test_nkk_tables.cpp
  * @brief The start-up values of each module against the NKK application notes for the OLED

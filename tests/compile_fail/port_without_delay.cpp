@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-isf15acp4 authors
 /**
  * @file port_without_delay.cpp
  * @brief Must NOT compile: the reset, supply and engine waits need the port's DelayUs().

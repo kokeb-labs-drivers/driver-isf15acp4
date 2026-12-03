@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 The driver-isf15acp4 authors
 # A project outside the source tree that uses only the installed package:
 # find_package(isf15acp4) and isf15acp4::isf15acp4. Run by tests/check_install.cmake.
 cmake_minimum_required(VERSION 3.16)

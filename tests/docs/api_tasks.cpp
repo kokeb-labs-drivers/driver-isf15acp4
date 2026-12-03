@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 The driver-isf15acp4 authors
 /**
  * @file api_tasks.cpp
  * @brief The API guide's examples, compiled by the host build (never run).
