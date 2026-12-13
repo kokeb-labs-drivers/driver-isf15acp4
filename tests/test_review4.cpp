@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-isf15acp4 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_review4.cpp
  * @brief Tests from review round 4: every wait is bounded even on a configuration that was never

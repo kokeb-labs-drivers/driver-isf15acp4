@@ -2,7 +2,7 @@
  * @file isf15acp4_types.hpp
  * @brief Public types of the ISF15ACP4 driver: errors, `Result<T>`, the display and button
  * configuration, the module variants and the colour helpers.
- * @copyright Copyright (c) 2026 The driver-isf15acp4 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Everything here is plain data with no platform dependency. `Config{}` describes the ISF15ACP4

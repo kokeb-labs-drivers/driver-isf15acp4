@@ -1,7 +1,7 @@
 /**
  * @file isf15acp4.ipp
  * @brief ISF15ACP4 driver implementation, included by `isf15acp4.hpp`.
- * @copyright Copyright (c) 2026 The driver-isf15acp4 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * Section numbers refer to the SSD1331 datasheet Rev 1.2; "NKK" is the ISF15ACP4 sheet.
  */

@@ -1,7 +1,7 @@
 /**
  * @file isf15acp4.hpp
  * @brief ISF15ACP4 driver: the one header to include.
- * @copyright Copyright (c) 2026 The driver-isf15acp4 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * `isf15acp4::ISF15ACP4<Port>` drives one NKK ISF15ACP4 frameless OLED pushbutton through a

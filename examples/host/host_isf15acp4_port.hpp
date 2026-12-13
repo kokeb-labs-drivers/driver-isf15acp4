@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-isf15acp4 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file host_isf15acp4_port.hpp
  * @brief The host port: the driver's hooks over a simulated ISF15ACP4, so the example runs on any

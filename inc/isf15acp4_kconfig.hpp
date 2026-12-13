@@ -1,7 +1,7 @@
 /**
  * @file isf15acp4_kconfig.hpp
  * @brief Optional ESP-IDF layer: a `Config` built from the `CONFIG_ISF15ACP4_*` Kconfig options.
- * @copyright Copyright (c) 2026 The driver-isf15acp4 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Include this header only where you want menuconfig to choose the defaults; the driver never

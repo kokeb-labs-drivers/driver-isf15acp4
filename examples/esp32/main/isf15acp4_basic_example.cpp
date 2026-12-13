@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-isf15acp4 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file isf15acp4_basic_example.cpp
  * @brief Start the ISF15ACP4 from the menuconfig values, draw a test picture and follow the button:
