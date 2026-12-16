@@ -2,7 +2,7 @@
  * @file isf15acp4_registers.hpp
  * @brief SSD1331 command set: opcodes, parameter fields, limits and timing (SSD1331 datasheet
  * Rev 1.2, sections 7 to 9 and 12; NKK ISF15ACP4 sheet E7).
- * @copyright Copyright (c) 2026 The driver-isf15acp4 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The display controller has no readable register: serial mode is write only (SSD1331 section 8.1,

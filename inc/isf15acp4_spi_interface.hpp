@@ -3,7 +3,7 @@
  * @file isf15acp4_spi_interface.hpp
  * @brief The write-only SPI port of the ISF15ACP4 driver: the CRTP base, its pin enums, the
  * `SpiPort` concept and the bus requirements.
- * @copyright Copyright (c) 2026 The driver-isf15acp4 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The driver never calls an SDK. It calls hooks on a class you derive from

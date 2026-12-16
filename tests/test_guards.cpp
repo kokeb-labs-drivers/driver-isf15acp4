@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-isf15acp4 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_guards.cpp
  * @brief Tests added after mutation testing: each one pins a behaviour that a one-edit change of

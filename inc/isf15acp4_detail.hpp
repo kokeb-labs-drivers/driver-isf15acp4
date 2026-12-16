@@ -2,7 +2,7 @@
  * @file isf15acp4_detail.hpp
  * @brief Compile-time helpers of the ISF15ACP4 driver: typed integer literals, exact hook matching,
  * typed register fields and enumeration checks.
- * @copyright Copyright (c) 2026 The driver-isf15acp4 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * Everything here is `constexpr` or used only in unevaluated operands, so it adds no code to the

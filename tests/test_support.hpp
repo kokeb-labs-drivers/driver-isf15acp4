@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-isf15acp4 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file test_support.hpp
  * @brief Shared helpers of the host tests: a driver on the full port, and model queries.

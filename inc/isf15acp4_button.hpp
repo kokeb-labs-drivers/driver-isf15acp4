@@ -2,7 +2,7 @@
  * @file isf15acp4_button.hpp
  * @brief The switch debouncer: a time-injected state machine with press, release, long-press and
  * repeat events.
- * @copyright Copyright (c) 2026 The driver-isf15acp4 authors. SPDX-License-Identifier: MIT
+ * @copyright Copyright (c) 2026 Kokeb Labs. SPDX-License-Identifier: MIT
  *
  * @details
  * The switch is an SPST normally-open contact (NKK sheet E4: "Leave actuator: 1 - 2 OFF, push

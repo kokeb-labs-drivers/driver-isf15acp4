@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Copyright (c) 2026 The driver-isf15acp4 authors
+// Copyright (c) 2026 Kokeb Labs
 /**
  * @file main.cpp
  * @brief The ISF15ACP4 driver on your PC: start a simulated module, draw, and follow the button.
