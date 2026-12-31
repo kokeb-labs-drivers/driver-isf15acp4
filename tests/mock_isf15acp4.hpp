@@ -230,6 +230,10 @@ public:
   [[nodiscard]] uint8_t Gray(int i) const noexcept {
     return gray_[static_cast<unsigned>(i)];
   }
+  /// The last A[7:0] of A0h, the re-map and colour depth byte.
+  [[nodiscard]] uint8_t RemapByte() const noexcept {
+    return regs_[0xA0];
+  }
   [[nodiscard]] bool FillEnabled() const noexcept {
     return fill_;
   }
