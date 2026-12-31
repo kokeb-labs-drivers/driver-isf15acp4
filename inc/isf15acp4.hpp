@@ -43,7 +43,8 @@ namespace detail {
 
 /// The port declares something called `ReadSwitch`.
 template <typename Port>
-concept DeclaresReadSwitch = requires(Port& port, bool& high) { port.ReadSwitch(high); };
+concept DeclaresReadSwitch =
+    requires { &Port::ReadSwitch; } || requires(Port& port, bool& high) { port.ReadSwitch(high); };
 
 /// The port reads the switch pin: `bool ReadSwitch(bool& high) noexcept`; `high` is the physical
 /// level.
@@ -53,7 +54,7 @@ concept HasReadSwitch =
 
 /// The port declares something called `NowMs`.
 template <typename Port>
-concept DeclaresNowMs = requires(Port& port) { port.NowMs(); };
+concept DeclaresNowMs = requires { &Port::NowMs; } || requires(Port& port) { port.NowMs(); };
 
 /// The port has a clock: `uint32_t NowMs() noexcept`.
 template <typename Port>
@@ -61,7 +62,8 @@ concept HasNowMs = requires { ExactHook<Port, uint32_t() noexcept>::Take(&Port::
 
 /// The port declares something called `DelayUs`.
 template <typename Port>
-concept DeclaresDelayUs = requires(Port& port) { port.DelayUs(1_u32); };
+concept DeclaresDelayUs =
+    requires { &Port::DelayUs; } || requires(Port& port) { port.DelayUs(1_u32); };
 
 /// The port waits: `void DelayUs(uint32_t us) noexcept`. A narrower parameter would truncate long
 /// waits.
@@ -70,7 +72,8 @@ concept HasDelayUs = requires { ExactHook<Port, void(uint32_t) noexcept>::Take(&
 
 /// The port declares something called `Log`.
 template <typename Port>
-concept DeclaresLog = requires(Port& port) { port.Log(LogLevel::Info, ""); };
+concept DeclaresLog =
+    requires { &Port::Log; } || requires(Port& port) { port.Log(LogLevel::Info, ""); };
 
 /// The port takes log lines: `void Log(LogLevel, const char* message) noexcept`.
 template <typename Port>
