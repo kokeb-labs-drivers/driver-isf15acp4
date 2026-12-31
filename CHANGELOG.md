@@ -6,6 +6,12 @@ version bump (a minor bump before 1.0).
 
 ## [Unreleased]
 
+### Breaking
+
+- A `ReadSwitch()`, `NowMs()` or `Log()` hook with the wrong parameters is a compile error. It was taken for a
+  missing hook and never called. A port with such a member under a hook's name must correct its signature or rename
+  it.
+
 ### Added
 
 - ISF15ACP4 driver, first version: a 96 x 64 colour OLED on write-only SPI and a debounced switch.
